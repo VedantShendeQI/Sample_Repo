@@ -1,0 +1,9 @@
+streamlit
+requests
+langchain
+langgraph
+langchain-groq
+python-dotenv
+typing_extensions
+pydantic
+IPython
